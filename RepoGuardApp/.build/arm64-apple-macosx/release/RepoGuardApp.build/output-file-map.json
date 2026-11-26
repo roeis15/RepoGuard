@@ -1,0 +1,31 @@
+{
+  "": {
+    "dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.d",
+    "object": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.o",
+    "swift-dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/primary.swiftdeps"
+  },
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/BackendProcessManager.swift": {
+    "object": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swift.o",
+    "swiftmodule": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swiftdeps",
+    "diagnostics": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.dia"
+  },
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/MainWindowView.swift": {
+    "object": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swift.o",
+    "swiftmodule": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView~partial.swiftmodule",
+    "swift-dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swiftdeps",
+    "diagnostics": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.dia"
+  },
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/RepoGuardApp.swift": {
+    "object": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swift.o",
+    "swiftmodule": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swiftdeps",
+    "diagnostics": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.dia"
+  },
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/WebContainerView.swift": {
+    "object": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swift.o",
+    "swiftmodule": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swiftdeps",
+    "diagnostics": "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.dia"
+  }
+}

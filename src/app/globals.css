@@ -1,0 +1,308 @@
+@import "tailwindcss";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html, body {
+  background-color: #05070d;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ultra-sharp-bg {
+  image-rendering: -webkit-optimize-contrast;
+  filter: contrast(1.08) saturate(1.12) brightness(1);
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.light-sharp-bg {
+  image-rendering: -webkit-optimize-contrast;
+  filter: contrast(1.07) saturate(1.16) brightness(1.05);
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: opacity, transform;
+}
+
+.backdrop-overlay {
+  background: linear-gradient(180deg, rgba(5, 7, 13, 0.22) 0%, rgba(5, 7, 13, 0.05) 50%, rgba(5, 7, 13, 0.28) 100%);
+}
+
+/* Dark Mode — Live glass with crisp readable typography */
+.scanner-card-link {
+  position: relative;
+  background: linear-gradient(180deg, rgba(6, 9, 18, 0.08) 0%, rgba(6, 9, 18, 0.22) 100%);
+  backdrop-filter: blur(5px) saturate(130%);
+  -webkit-backdrop-filter: blur(5px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.scanner-card-link:hover {
+  transform: translateY(-3px) scale(1.015);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(6, 9, 18, 0.28) 100%);
+  border-color: rgba(255, 255, 255, 0.62);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.34);
+}
+
+.card-text-crisp {
+  font-weight: 600;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.85);
+}
+
+.hover-glass-box {
+  background: rgba(6, 9, 18, 0.14);
+  backdrop-filter: blur(5px) saturate(130%);
+  -webkit-backdrop-filter: blur(5px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.hover-glass-box:hover {
+  transform: translateY(-2px) scale(1.01);
+  background: rgba(255, 255, 255, 0.10);
+  border-color: rgba(255, 255, 255, 0.58);
+}
+
+.hover-glass-chip {
+  background: rgba(6, 9, 18, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.top-circle-btn {
+  border-radius: 9999px;
+  background: rgba(6, 9, 18, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  font-weight: 600;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.top-circle-btn:hover {
+  transform: scale(1.03);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+/* =========================================================
+   Light Mode — Transparent Live Backdrop + High-Contrast Text
+   ========================================================= */
+
+/* REPOGUARD SMOKED GLASS & UNIVERSAL WHITE TEXT (LIGHT & DARK) */
+html.theme-light,
+html.theme-light body {
+  color: #ffffff !important;
+  background-color: #050811 !important;
+}
+
+html.theme-light *,
+html.theme-light h1,
+html.theme-light h2,
+html.theme-light h3,
+html.theme-light p,
+html.theme-light span,
+html.theme-light label,
+html.theme-light button,
+html.theme-light a,
+html.theme-light .card-text-crisp {
+  color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+html.theme-light h1,
+html.theme-light h2,
+html.theme-light h3,
+html.theme-light .card-text-crisp {
+  font-weight: 800 !important;
+}
+
+/* זכוכית מעושנת שקופה-עדינה: רואים את האסטרונאוט והרקע החי + הטקסט הלבן חד ב-100% */
+html.theme-light .scanner-card-link,
+html.theme-light .hover-glass-box,
+html.theme-light .hover-glass-chip,
+html.theme-light .top-circle-btn,
+html.theme-light main [class*="rounded-2xl"][class*="border"],
+html.theme-light main [class*="rounded-3xl"][class*="border"],
+html.theme-light main [class*="rounded-xl"][class*="border"] {
+  background: rgba(6, 11, 28, 0.42) !important;
+  backdrop-filter: blur(12px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(130%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.18), 0 8px 24px rgba(2, 6, 23, 0.25) !important;
+}
+
+html.theme-light .scanner-card-link:hover,
+html.theme-light .hover-glass-box:hover,
+html.theme-light .top-circle-btn:hover {
+  background: rgba(12, 20, 46, 0.54) !important;
+  border-color: rgba(255, 255, 255, 0.42) !important;
+}
+
+html.theme-light main textarea,
+html.theme-light main input[type="text"],
+html.theme-light main input[type="search"],
+html.theme-light main pre,
+html.theme-light main code,
+html.theme-light main select {
+  background: rgba(6, 11, 28, 0.55) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  font-weight: 600 !important;
+}
+
+html.theme-light main button {
+  background: rgba(10, 18, 42, 0.52) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  font-weight: 700 !important;
+}
+
+html.theme-light main button:hover {
+  background: rgba(18, 30, 66, 0.68) !important;
+  border-color: rgba(255, 255, 255, 0.48) !important;
+}
+
+html.theme-light input::placeholder,
+html.theme-light textarea::placeholder {
+  color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* REPOGUARD HOME TRANSPARENCY & CLEAN PAGE BG */
+/* מונע שכבת רקע כהה על העטיפה הראשית של העמודים */
+main,
+main > div[class*="min-h-"] {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* עמוד הבית במצב בהיר: ריבועים שקופים יותר שמשתלבים עם הרקע החי */
+html.theme-light .scanner-card-link {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(10, 18, 42, 0.16) 100%) !important;
+  backdrop-filter: blur(8px) saturate(125%) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(125%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.32) !important;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.15) !important;
+}
+
+html.theme-light .scanner-card-link:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(10, 18, 42, 0.22) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+html.theme-light .hover-glass-chip,
+html.theme-light .top-circle-btn {
+  background: rgba(10, 18, 42, 0.24) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+}
+
+/* REPOGUARD FINAL POLISH: DARK SANDBOX & LIGHT HOME BORDERS */
+
+/* 1. עמוד Sandbox במצב חשוך: כרטיסים ותיבות כהים יותר ואחידים עם שאר העמודים */
+html:not(.theme-light) main [class*="bg-black/35"],
+html:not(.theme-light) main [class*="bg-black/40"] {
+  background-color: rgba(6, 10, 24, 0.68) !important;
+  backdrop-filter: blur(12px) saturate(125%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(125%) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 2. עמוד הבית במצב בהיר: מסגרות בהירות וחדות כמו בעמוד הבית הכהה */
+html.theme-light .scanner-card-link {
+  border: 1.5px solid rgba(255, 255, 255, 0.62) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45), 0 8px 24px rgba(2, 6, 23, 0.16) !important;
+}
+
+html.theme-light .scanner-card-link:hover {
+  border-color: rgba(255, 255, 255, 0.88) !important;
+}
+
+/* REPOGUARD LIGHT HOME BLEND */
+html.theme-light .scanner-card-link {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.07) 100%) !important;
+  backdrop-filter: blur(7px) saturate(125%) !important;
+  -webkit-backdrop-filter: blur(7px) saturate(125%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.45), 0 8px 24px rgba(15, 23, 42, 0.12) !important;
+}
+
+html.theme-light .scanner-card-link:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0.12) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.80) !important;
+}
+
+html.theme-light .hover-glass-chip,
+html.theme-light .hover-glass-box {
+  background: rgba(255, 255, 255, 0.18) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* REPOGUARD LIGHT HOME EXTRA SHEER */
+html.theme-light .scanner-card-link {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%) !important;
+  backdrop-filter: blur(4px) saturate(115%) !important;
+  -webkit-backdrop-filter: blur(4px) saturate(115%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.42) !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 6px 18px rgba(15, 23, 42, 0.08) !important;
+}
+
+html.theme-light .scanner-card-link:hover {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.05) 100%) !important;
+  border-color: rgba(255, 255, 255, 0.72) !important;
+}
+
+html.theme-light .hover-glass-chip {
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  border-color: rgba(255, 255, 255, 0.38) !important;
+}
+
+/* REPOGUARD ANTI-GAP FIXED BACKDROP */
+html, body {
+  background-color: #050811 !important;
+  overscroll-behavior: none !important;
+}
+
+/* REPOGUARD EDGE SEAM & NAV PILL FIX */
+/* 1. ביטול הפס הדק בצד שמאל/ימין של הרקע */
+html {
+  scrollbar-gutter: auto !important;
+}
+
+.ultra-sharp-bg,
+.light-sharp-bg {
+  transform: scale(1.015) translateZ(0) !important;
+}
+
+/* 2. החלפת האפור האטום בכפתורי הסרגל העליון לזכוכית Liquid Glass נקייה */
+header .\!bg-white\/75,
+nav .\!bg-white\/75,
+header [aria-current="page"],
+nav [aria-current="page"] {
+  background-color: rgba(255, 255, 255, 0.20) !important;
+  backdrop-filter: blur(10px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  color: #ffffff !important;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.35), 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* REPOGUARD NO-SELECT UI */
+header, nav, .top-circle-btn {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}

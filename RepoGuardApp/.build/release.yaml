@@ -1,0 +1,66 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "PackageStructure": ["<PackageStructure>"]
+  "RepoGuard-arm64-apple-macosx-release.exe": ["<RepoGuard-arm64-apple-macosx-release.exe>"]
+  "RepoGuardApp-arm64-apple-macosx-release.module": ["<RepoGuardApp-arm64-apple-macosx-release.module>"]
+  "main": ["<RepoGuard-arm64-apple-macosx-release.exe>","<RepoGuardApp-arm64-apple-macosx-release.module>"]
+  "test": ["<RepoGuard-arm64-apple-macosx-release.exe>","<RepoGuardApp-arm64-apple-macosx-release.module>"]
+default: "main"
+nodes:
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swift.o"]
+    outputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard.product/Objects.LinkFileList"
+
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/BackendProcessManager.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/MainWindowView.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/RepoGuardApp.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/WebContainerView.swift"]
+    outputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/sources"]
+    description: "Write auxiliary file /Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/sources"
+
+  "/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+
+  "<RepoGuard-arm64-apple-macosx-release.exe>":
+    tool: phony
+    inputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard"]
+    outputs: ["<RepoGuard-arm64-apple-macosx-release.exe>"]
+
+  "<RepoGuardApp-arm64-apple-macosx-release.module>":
+    tool: phony
+    inputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/Modules/RepoGuardApp.swiftmodule"]
+    outputs: ["<RepoGuardApp-arm64-apple-macosx-release.module>"]
+
+  "C.RepoGuard-arm64-apple-macosx-release.exe":
+    tool: shell
+    inputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard.product/Objects.LinkFileList"]
+    outputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard"]
+    description: "Linking ./.build/arm64-apple-macosx/release/RepoGuard"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release","-o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard","-module-name","RepoGuard","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-dead_strip","-Xlinker","-alias","-Xlinker","_RepoGuardApp_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuard.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.RepoGuardApp-arm64-apple-macosx-release.module":
+    tool: shell
+    inputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/BackendProcessManager.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/MainWindowView.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/RepoGuardApp.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/WebContainerView.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/sources"]
+    outputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/BackendProcessManager.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/MainWindowView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/RepoGuardApp.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/WebContainerView.swift.o","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/Modules/RepoGuardApp.swiftmodule"]
+    description: "Compiling Swift Module 'RepoGuardApp' (4 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","RepoGuardApp","-emit-dependencies","-emit-module","-emit-module-path","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/Modules/RepoGuardApp.swiftmodule","-output-file-map","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/output-file-map.json","-whole-module-optimization","-num-threads","10","-c","@/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/RepoGuardApp.build/sources","-I","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/Modules","-target","arm64-apple-macosx13.0","-whole-module-optimization","-num-threads","10","-serialize-diagnostics","-O","-j10","-DSWIFT_PACKAGE","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/.build/arm64-apple-macosx/release/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","RepoGuardApp_main","-color-diagnostics","-swift-version","5","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.5.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","repoguardapp"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Sources/RepoGuardApp/","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Package.swift","/Users/user/Documents/APP👨🏼‍💻/repoguard🛸/repoguard-enterprise/RepoGuardApp/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+
